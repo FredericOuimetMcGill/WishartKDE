@@ -1,0 +1,25 @@
+\begin{table}[H]
+\caption{Mean bandwidth computation time (in milliseconds) for each method, model and sample size. Bold indicates the smallest mean among the six competitors for the corresponding model and sample size.}
+\label{tab:mean.time}
+\footnotesize
+\renewcommand{\arraystretch}{0.8}
+\setlength{\tabcolsep}{1.5pt}
+\centering
+\begin{tabular}{c|cccccc|cccccc|cccccc}
+\toprule
+ & \multicolumn{6}{c|}{$n = 100$} & \multicolumn{6}{c|}{$n = 200$} & \multicolumn{6}{c}{$n = 300$} \\
+\midrule
+Model & $W_{\text{\hspace{-0.4mm}lscv}}$ & $W_{\text{\hspace{-0.4mm}lcv}}$ & $\mathrm{LG}_{\text{lscv}}$ & $\mathrm{LG}_{\text{lcv}}$ & $\mathrm{G}_{\text{lscv}}$ & $\mathrm{G}_{\text{lcv}}$ & $W_{\text{\hspace{-0.4mm}lscv}}$ & $W_{\text{\hspace{-0.4mm}lcv}}$ & $\mathrm{LG}_{\text{lscv}}$ & $\mathrm{LG}_{\text{lcv}}$ & $\mathrm{G}_{\text{lscv}}$ & $\mathrm{G}_{\text{lcv}}$ & $W_{\text{\hspace{-0.4mm}lscv}}$ & $W_{\text{\hspace{-0.4mm}lcv}}$ & $\mathrm{LG}_{\text{lscv}}$ & $\mathrm{LG}_{\text{lcv}}$ & $\mathrm{G}_{\text{lscv}}$ & $\mathrm{G}_{\text{lcv}}$ \\
+\midrule
+$(M_{1}, \Sigma_{1})$ & 110 & \textbf{46} & 73 & 48 & 102 & 120 & 444 & 189 & 295 & \textbf{187} & 190 & 504 & 1029 & 435 & 680 & \textbf{434} & 440 & 1064 \\
+$(M_{1}, \Sigma_{2})$ & 109 & \textbf{46} & 74 & 48 & 49 & 107 & 455 & 190 & 296 & \textbf{189} & 191 & 332 & 996 & 423 & 673 & \textbf{422} & 440 & 728 \\
+$(M_{1}, \Sigma_{3})$ & 108 & \textbf{46} & 79 & 51 & 49 & 65 & 443 & 185 & 314 & 198 & \textbf{183} & 202 & 1011 & 431 & 714 & 445 & \textbf{402} & 433 \\
+$(M_{2}, \Sigma_{1})$ & 114 & 47 & 75 & 48 & 57 & \textbf{31} & 447 & 188 & 288 & 187 & 233 & \textbf{133} & 1017 & 429 & 671 & 426 & 547 & \textbf{311} \\
+$(M_{2}, \Sigma_{2})$ & 108 & 45 & 73 & 47 & 58 & \textbf{32} & 442 & 187 & 292 & 188 & 242 & \textbf{136} & 1026 & 427 & 671 & 423 & 568 & \textbf{319} \\
+$(M_{2}, \Sigma_{3})$ & 108 & 45 & 73 & 48 & 68 & \textbf{38} & 441 & 186 & 299 & 187 & 281 & \textbf{164} & 1008 & 427 & 670 & 436 & 647 & \textbf{377} \\
+$(M_{3}, \Sigma_{1})$ & 109 & 45 & 71 & 47 & 55 & \textbf{32} & 445 & 187 & 292 & 190 & 233 & \textbf{132} & 1024 & 431 & 673 & 420 & 533 & \textbf{303} \\
+$(M_{3}, \Sigma_{2})$ & 109 & 45 & 73 & 48 & 58 & \textbf{33} & 459 & 191 & 302 & 195 & 249 & \textbf{142} & 1025 & 433 & 675 & 430 & 564 & \textbf{315} \\
+$(M_{3}, \Sigma_{3})$ & 107 & 46 & 74 & 48 & 66 & \textbf{36} & 464 & 196 & 309 & 196 & 282 & \textbf{162} & 1021 & 429 & 680 & 431 & 620 & \textbf{368} \\
+\bottomrule
+\end{tabular}
+\end{table}

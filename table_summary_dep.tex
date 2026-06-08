@@ -1,0 +1,80 @@
+%%% TABLE 1
+\begin{table}[!ht]
+\caption{Comparison of the Wishart (W), log-Gaussian (LG), and Gaussian (G) methods in terms of the median and interquartile range (IQR) of $1024$ RISE values ($\times 10^5$) for different configurations of autoregressive coefficient matrices ($M_i, \, i\in \{1,2,3\}$), innovation covariance matrices ($\Sigma_j, \, j\in \{1,2,3\}$), and sample sizes $n \in \{100, 200, 300\}$. Dark gray cells indicate the smallest value among the six competitors for the corresponding model, sample size, and statistic; light gray cells indicate the second smallest.}
+\label{tab:summary}
+
+\footnotesize\renewcommand{\arraystretch}{0.67}
+\setlength{\tabcolsep}{8pt}
+\centering
+{
+\begin{tabular}{cc|ccc|ccc}
+\toprule
+\multicolumn{2}{c|}{} & $n = 100$ & $n = 200$ & $n = 300$ & $n = 100$ & $n = 200$ & $n = 300$ \\
+\cmidrule(r){1-2}\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Model & Method & \multicolumn{3}{c|}{Median RISE} & \multicolumn{3}{c}{IQR RISE} \\
+\midrule
+$(M_1,\Sigma_1)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!30}2995 & \cellcolor{black!30}2630 & \cellcolor{black!30}2479 & \cellcolor{black!10}719 & \cellcolor{black!10}621 & \cellcolor{black!10}482 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & 3104 & 2785 & 2590 & 889 & 745 & 650 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 3964 & 3670 & 3386 & 2069 & 1586 & 1230 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & \cellcolor{black!10}3087 & \cellcolor{black!10}2763 & \cellcolor{black!10}2520 & 1343 & 960 & 822 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 4050 & 3773 & 3641 & \cellcolor{black!30}559 & \cellcolor{black!30}325 & \cellcolor{black!30}285 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 4490 & 4318 & 4253 & 831 & 675 & 534 \\ 
+\midrule
+$(M_1,\Sigma_2)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!30}4167 & \cellcolor{black!30}3813 & \cellcolor{black!30}3580 & \cellcolor{black!10}1154 & \cellcolor{black!30}966 & \cellcolor{black!30}828 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & \cellcolor{black!10}4371 & \cellcolor{black!10}3979 & \cellcolor{black!10}3764 & 1355 & 1225 & 1058 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 5681 & 5477 & 5150 & 3222 & 2500 & 2086 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & 4602 & 4116 & 3890 & 2105 & 1652 & 1282 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 5805 & 5578 & 5402 & \cellcolor{black!30}1133 & \cellcolor{black!10}1009 & \cellcolor{black!10}940 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 6069 & 6061 & 6064 & 1225 & 1248 & 1262 \\ 
+\midrule
+$(M_1,\Sigma_3)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!10}8886 & \cellcolor{black!10}8176 & \cellcolor{black!10}7715 & \cellcolor{black!10}2487 & 2104 & 1847 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & 9225 & 8484 & 8062 & 3335 & 2696 & 2136 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 10655 & 9790 & 9386 & 5310 & 4083 & 3502 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & \cellcolor{black!30}8685 & \cellcolor{black!30}7782 & \cellcolor{black!30}7356 & 3892 & 3024 & 2549 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 15648 & 15463 & 15305 & 4428 & \cellcolor{black!10}313 & \cellcolor{black!10}295 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 11608 & 11569 & 11540 & \cellcolor{black!30}140 & \cellcolor{black!30}181 & \cellcolor{black!30}208 \\ 
+\midrule
+$(M_2,\Sigma_1)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!30}8745 & \cellcolor{black!10}7746 & \cellcolor{black!10}7180 & 1885 & 1626 & 1281 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & 9137 & 8078 & 7497 & 2383 & 2027 & 1789 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 11379 & 9743 & 9157 & 5563 & 4080 & 3401 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & \cellcolor{black!10}8992 & \cellcolor{black!30}7473 & \cellcolor{black!30}6984 & 3266 & 2572 & 2029 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 9313 & 8422 & 7845 & \cellcolor{black!30}842 & \cellcolor{black!30}699 & \cellcolor{black!30}562 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 11166 & 10267 & 9750 & \cellcolor{black!10}1327 & \cellcolor{black!10}1223 & \cellcolor{black!10}1011 \\ 
+\midrule
+$(M_2,\Sigma_2)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!30}14596 & \cellcolor{black!10}12817 & \cellcolor{black!10}11835 & 3268 & 2508 & 2317 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & 15083 & 13504 & 12382 & 4153 & 3243 & 2953 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 18952 & 16513 & 15364 & 10064 & 6417 & 5759 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & \cellcolor{black!10}14854 & \cellcolor{black!30}12790 & \cellcolor{black!30}11536 & 5586 & 4153 & 3483 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 17141 & 15597 & 14727 & \cellcolor{black!30}1229 & \cellcolor{black!30}995 & \cellcolor{black!30}797 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 20592 & 19213 & 18408 & \cellcolor{black!10}1814 & \cellcolor{black!10}1869 & \cellcolor{black!10}1781 \\ 
+\midrule
+$(M_2,\Sigma_3)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!30}44424 & \cellcolor{black!10}40248 & \cellcolor{black!10}37370 & \cellcolor{black!10}10264 & \cellcolor{black!10}8305 & \cellcolor{black!10}7923 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & 45386 & 41421 & 38707 & 12667 & 10888 & 9632 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 53801 & 49119 & 46359 & 24064 & 19871 & 16117 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & \cellcolor{black!10}44852 & \cellcolor{black!30}40124 & \cellcolor{black!30}37179 & 15237 & 12274 & 10034 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 57287 & 54429 & 52591 & \cellcolor{black!30}5839 & \cellcolor{black!30}8119 & \cellcolor{black!30}7500 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 67270 & 59194 & 57714 & 11334 & 13722 & 8212 \\ 
+\midrule
+$(M_3,\Sigma_1)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!30}7955 & \cellcolor{black!10}7079 & \cellcolor{black!10}6533 & 1639 & 1405 & 1269 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & 8270 & 7420 & 6890 & 2102 & 1935 & 1677 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 10277 & 9138 & 8481 & 4614 & 4086 & 3160 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & \cellcolor{black!10}8163 & \cellcolor{black!30}7072 & \cellcolor{black!30}6391 & 3190 & 2560 & 1903 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 9118 & 8255 & 7748 & \cellcolor{black!30}688 & \cellcolor{black!30}592 & \cellcolor{black!30}475 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 10972 & 10112 & 9651 & \cellcolor{black!10}1177 & \cellcolor{black!10}1065 & \cellcolor{black!10}1081 \\ 
+\midrule
+$(M_3,\Sigma_2)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!30}12789 & \cellcolor{black!30}11588 & \cellcolor{black!10}10776 & 2769 & 2379 & 1876 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & 13255 & 12168 & 11325 & 3430 & 3018 & 2533 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 16473 & 15435 & 14156 & 7839 & 6504 & 5006 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & \cellcolor{black!10}13032 & \cellcolor{black!10}11782 & \cellcolor{black!30}10568 & 4841 & 3632 & 3059 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 16418 & 15002 & 14233 & \cellcolor{black!30}1191 & \cellcolor{black!30}1091 & \cellcolor{black!30}918 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 18806 & 18122 & 17746 & \cellcolor{black!10}1406 & \cellcolor{black!10}1507 & \cellcolor{black!10}1464 \\ 
+\midrule
+$(M_3,\Sigma_3)$ & $\mathrm{W}_{\mathrm{lscv}}$ & \cellcolor{black!10}38348 & \cellcolor{black!10}34153 & \cellcolor{black!10}31769 & \cellcolor{black!10}9646 & \cellcolor{black!10}8164 & \cellcolor{black!10}7548 \\ 
+ & $\mathrm{W}_{\mathrm{lcv}}$ & 38867 & 34849 & 33095 & 11652 & 9076 & 8911 \\ 
+ & $\mathrm{LG}_{\mathrm{lscv}}$ & 41400 & 39278 & 39464 & 20892 & 18455 & 17452 \\ 
+ & $\mathrm{LG}_{\mathrm{lcv}}$ & \cellcolor{black!30}35924 & \cellcolor{black!30}32412 & \cellcolor{black!30}30671 & 13841 & 11980 & 10726 \\ 
+ & $\mathrm{G}_{\mathrm{lscv}}$ & 49593 & 48822 & 47898 & \cellcolor{black!30}2736 & \cellcolor{black!30}2240 & \cellcolor{black!30}2111 \\ 
+ & $\mathrm{G}_{\mathrm{lcv}}$ & 51964 & 51181 & 50429 & 12542 & 12665 & 10038 \\ 
+\bottomrule
+\end{tabular}}
+\end{table}
